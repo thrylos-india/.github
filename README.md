@@ -145,7 +145,7 @@ Our dedicated recruitment and career platform, connecting aspiring professionals
 
 ### 🎮 THRYLOS
 
-**Website:** https://thrylos.netlify.app
+**Website:** https://thrylos.in
 
 An esports and gaming technology initiative focused on competitive gaming experiences, digital engagement, and gaming communities.
 
@@ -166,12 +166,6 @@ A hackathon and innovation initiative designed to encourage problem-solving, cre
 **Website:** https://hackespace.netlify.app
 
 A collaborative workspace initiative designed to support developer teams, project coordination, attendance, daily activities, and team collaboration.
-
-### 🏆 MUEsports India
-
-**Website:** https://muesportsindia.netlify.app
-
-An esports and digital engagement initiative focused on gaming communities and competitive experiences.
 
 ---
 
